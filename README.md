@@ -4,6 +4,7 @@ https://andresfelipeoq.github.io/Portafolio-de-Cursos/
 
 Sitio web educativo desarrollado para presentar cursos, publicaciones y recursos académicos de Andrés Felipe Osorio Quintero, Ingeniero de Software y docente universitario.
 
+ www.youtube.com/@TecnicosUdeCaldas
 
 El sitio reúne cursos organizados en diferentes áreas de formación:
 
