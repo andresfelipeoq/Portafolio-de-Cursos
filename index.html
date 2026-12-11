@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cursos Docente Andrés Felipe Osorio Quintero</title>
+<meta name="description" content="Portafolio de cursos, libro y manuales de Andrés Felipe Osorio Quintero, Ingeniero de Software y docente universitario.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="progress" aria-hidden="true"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="top">
+  <a href="#inicio" class="brand">Cursos Docente Andrés Felipe</a>
+  <button id="menuBtn" class="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  <nav id="nav" aria-label="Principal">
+    <a href="#sobre">Sobre mí</a><a href="#software">Software</a><a href="#web">Web</a><a href="#movil">Móvil</a><a href="#datos">Datos e IA</a><a href="#videojuegos">Videojuegos</a><a href="#terminal">Terminal</a><a href="#youtube">YouTube</a><a href="#publicaciones">Publicaciones</a>
+  </nav>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <p class="kicker">Sodevweb</p>
+  <h1>Andrés Felipe Osorio Quintero</h1>
+  <p class="sub"><span id="typed"></span><span class="caret" aria-hidden="true"></span></p>
+  <p class="lead">Ingeniero de Software y docente universitario. Cursos, libro y manuales reunidos en un solo lugar.</p>
+  <div class="actions">
+    <a class="btn" href="#cursos">Ver cursos</a>
+    <a class="btn ghost" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener noreferrer">YouTube</a>
+  </div>
+  <ul class="stats">
+    <li><strong id="cCursos" data-count="0">0</strong><span>cursos publicados</span></li>
+    <li><strong data-count="5">0</strong><span>manuales</span></li>
+    <li><strong data-count="1">0</strong><span>libro</span></li>
+  </ul>
+</section>
+
+<section id="sobre" class="sec reveal">
+  <h2>Sobre mí</h2>
+  <p>Soy Andrés Felipe Osorio Quintero, Ingeniero de Software y docente universitario. A lo largo de mi carrera he convertido lo que sé en material para enseñar. Cada enlace de este portafolio es parte de ese camino: cursos que he desarrollado desde la docencia en ingeniería de software, desarrollo web, aplicaciones móviles, datos, inteligencia artificial, redes, emprendimiento y videojuegos.</p>
+  <p>Aquí no solo encontrarás temas; encontrarás la forma en que los explico, los practico y los comparto con mis estudiantes. Además soy cofundador de <a href="https://andresfelipeoq.github.io/sodevweb/" target="_blank" rel="noopener noreferrer">Sodevweb</a>, una agencia de software.</p>
+</section>
+
+<section id="cursos" class="tools reveal" aria-label="Buscar cursos">
+  <label for="q" class="sr">Buscar curso</label>
+  <input id="q" type="search" placeholder="Buscar curso en tiempo real" autocomplete="off">
+  <div id="filters" role="group" aria-label="Filtrar por categoría">
+    <button class="chip on" data-f="all">Todos</button>
+    <button class="chip" data-f="soft">Software y redes</button>
+    <button class="chip" data-f="web">Web</button>
+    <button class="chip" data-f="mov">Móvil</button>
+    <button class="chip" data-f="dat">Datos e IA</button>
+    <button class="chip" data-f="vid">Videojuegos</button>
+  </div>
+  <p id="empty" hidden>No hay cursos con ese nombre. Prueba con otra palabra.</p>
+</section>
+
+<section id="software" class="sec reveal" data-cat="soft">
+  <h2>Software, redes y otros</h2>
+  <p>Aquí está la base de la profesión: cómo se diseña, se organiza y se mantiene el software, y cómo viajan los datos entre equipos. Se aprende arquitectura, gestión de proyectos, programación, redes, emprendimiento y ética digital. Importa porque un buen producto no depende solo del código, sino de la estructura, la infraestructura y las decisiones responsables que lo rodean.</p>
+  <div class="demo">
+    <h3>Simulador: viaje de un paquete</h3>
+    <p class="note">Un paquete sale del cliente, pasa por el router y el servidor DNS y llega al servidor web.</p>
+    <div class="net" id="net">
+      <span class="node" style="left:0">Cliente</span><span class="node" style="left:33%">Router</span><span class="node" style="left:66%">DNS</span><span class="node" style="left:100%">Servidor</span>
+      <i id="pkt" class="pkt"></i>
+    </div>
+    <button id="netBtn" class="btn">Enviar paquete</button>
+    <ol id="netLog" class="log" aria-live="polite"></ol>
+  </div>
+  <div class="grid" id="grid-soft"></div>
+</section>
+
+<section id="web" class="sec reveal" data-cat="web">
+  <h2>Web</h2>
+  <p>Este bloque recorre el ciclo completo de una solución web: analizar, diseñar, maquetar, programar, guardar datos, gestionar contenido y proteger la aplicación. Se aprende a escribir HTML y CSS ordenados, a dar vida a la interfaz con JavaScript y a pensar en seguridad desde el inicio. Importa porque la web es la puerta de entrada de casi cualquier servicio digital.</p>
+  <div class="demo">
+    <h3>Editor de botón en vivo</h3>
+    <div class="editor">
+      <div class="ctrls">
+        <label>Color <input id="bColor" type="color" value="#38bdf8"></label>
+        <label>Borde redondeado <input id="bRad" type="range" min="0" max="40" value="12"></label>
+        <label>Relleno <input id="bPad" type="range" min="6" max="30" value="14"></label>
+      </div>
+      <div class="prev"><button id="bBtn" type="button">Mi botón</button></div>
+      <pre id="bOut" aria-live="polite"></pre>
+    </div>
+  </div>
+  <div class="grid" id="grid-web"></div>
+</section>
+
+<section id="movil" class="sec reveal" data-cat="mov">
+  <h2>Móvil</h2>
+  <p>Las aplicaciones móviles exigen pensar en pantallas pequeñas, en el dedo como puntero y en recursos limitados. Este bloque cubre análisis, arquitectura, diseño, programación, bases de datos y seguridad en móviles, además de inteligencia artificial en el dispositivo. Importa porque el celular es hoy el principal medio de acceso a la tecnología.</p>
+  <div class="demo">
+    <h3>Maqueta de celular</h3>
+    <div class="phoneWrap">
+      <div class="phone"><div class="notch"></div><div id="phoneScreen" class="screen" aria-live="polite"></div></div>
+      <div id="phoneTabs" class="phoneTabs" role="group" aria-label="Pantallas del celular">
+        <button class="chip on" data-s="0">Inicio</button><button class="chip" data-s="1">Lista</button><button class="chip" data-s="2">Perfil</button>
+      </div>
+    </div>
+  </div>
+  <div class="grid" id="grid-mov"></div>
+</section>
+
+<section id="datos" class="sec reveal" data-cat="dat">
+  <h2>Datos e inteligencia artificial</h2>
+  <p>Los datos son la materia prima de las decisiones. Se aprende a almacenarlos, extraerlos y transformarlos con ETL, a manejar grandes volúmenes, a visualizarlos con claridad y a aplicar inteligencia artificial. Importa porque quien entiende los datos puede explicar lo que ocurre y anticipar lo que viene.</p>
+  <div class="demo">
+    <h3>Gráfico de barras dinámico</h3>
+    <p class="note">Valores de ejemplo generados al azar.</p>
+    <div id="chart" class="chart" aria-live="polite"></div>
+    <div class="actions"><button id="chSort" class="btn">Ordenar</button><button id="chRand" class="btn ghost">Actualizar datos</button></div>
+  </div>
+  <div class="grid" id="grid-dat"></div>
+</section>
+
+<section id="videojuegos" class="sec reveal" data-cat="vid">
+  <h2>Videojuegos</h2>
+  <p>Un videojuego reúne diseño, arquitectura, programación y bases de datos en un mismo proyecto. Se aprende a analizar una idea, diseñarla con creatividad, estructurar el código y desarrollar el juego. Importa porque es una forma muy motivadora de practicar ingeniería de software completa.</p>
+  <div class="demo">
+    <h3>Minijuego: atrapa los bloques</h3>
+    <p class="note">Mueve con las flechas, los botones o arrastrando sobre el lienzo. Puntaje: <b id="gScore">0</b> Vidas: <b id="gLives">3</b></p>
+    <canvas id="game" width="320" height="200" aria-label="Minijuego"></canvas>
+    <div class="actions"><button id="gL" class="btn ghost">Izquierda</button><button id="gR" class="btn ghost">Derecha</button></div>
+  </div>
+  <div class="grid" id="grid-vid"></div>
+</section>
+
+<section id="terminal" class="sec reveal">
+  <h2>Terminal interactiva</h2>
+  <p>Escribe un comando y presiona Enter. Prueba con: ayuda, cursos, libros, youtube, sobre-mi, limpiar.</p>
+  <div class="term" id="term">
+    <div id="termOut" aria-live="polite"></div>
+    <label class="line"><span>visitante@cursos:~$</span><input id="termIn" type="text" autocomplete="off" spellcheck="false" aria-label="Comando"></label>
+  </div>
+</section>
+
+<section id="youtube" class="sec reveal">
+  <h2>Canal de YouTube</h2>
+  <p>En el canal Técnicos UdeCaldas comparto contenido que complementa los cursos.</p>
+  <a class="btn" href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener noreferrer">Ir al canal</a>
+</section>
+
+<section id="publicaciones" class="sec reveal">
+  <h2>Libro y manuales</h2>
+  <p>Publicaciones de mi autoría, disponibles en Amazon.</p>
+  <div class="books">
+    <article class="cover c0"><span>Nueva Nación VI</span><small>Crónica de un gobierno improbable</small>
+      <div class="links"><a href="https://www.amazon.es/dp/B0FLK5GX9Q" target="_blank" rel="noopener noreferrer">Amazon.es</a><a href="https://www.amazon.com/dp/B0FL3D8GXQ" target="_blank" rel="noopener noreferrer">Amazon.com Kindle</a></div></article>
+    <article class="cover c1"><span>Manual Integral de Ingeniería de Software</span><div class="links"><a href="https://www.amazon.com/dp/B0HBR57DHZ" target="_blank" rel="noopener noreferrer">Ver en Amazon</a></div></article>
+    <article class="cover c2"><span>Manual Integral de Ingeniería Frontend</span><div class="links"><a href="https://www.amazon.com/dp/B0HBRGTR7P" target="_blank" rel="noopener noreferrer">Ver en Amazon</a></div></article>
+    <article class="cover c3"><span>Manual Integral de Ingeniería Backend</span><div class="links"><a href="https://www.amazon.com/dp/B0HBRDFPKP" target="_blank" rel="noopener noreferrer">Ver en Amazon</a></div></article>
+    <article class="cover c4"><span>Manual Integral de Ingeniería de Datos</span><div class="links"><a href="https://www.amazon.com/dp/B0HBRK3QJ1" target="_blank" rel="noopener noreferrer">Ver en Amazon</a></div></article>
+    <article class="cover c5"><span>Manual Integral de Marketing Digital Estratégico</span><div class="links"><a href="https://www.amazon.com/dp/B0HBRM2F39" target="_blank" rel="noopener noreferrer">Ver en Amazon</a></div></article>
+  </div>
+  <div class="small">
+    <p>Adicional, fui el creador de este libro: <b>Nueva Nación VI: Crónica de un gobierno improbable</b>.</p>
+    <p><a href="https://www.amazon.es/dp/B0FLK5GX9Q" target="_blank" rel="noopener noreferrer">Amazon.es</a> / <a href="https://www.amazon.com/dp/B0FL3D8GXQ" target="_blank" rel="noopener noreferrer">Edición Kindle en Amazon.com</a></p>
+    <p>También fui el creador de estos manuales, todos en Amazon:</p>
+    <ul>
+      <li><a href="https://www.amazon.com/dp/B0HBR57DHZ" target="_blank" rel="noopener noreferrer">Manual Integral de Ingeniería de Software</a></li>
+      <li><a href="https://www.amazon.com/dp/B0HBRGTR7P" target="_blank" rel="noopener noreferrer">Manual Integral de Ingeniería Frontend</a></li>
+      <li><a href="https://www.amazon.com/dp/B0HBRDFPKP" target="_blank" rel="noopener noreferrer">Manual Integral de Ingeniería Backend</a></li>
+      <li><a href="https://www.amazon.com/dp/B0HBRK3QJ1" target="_blank" rel="noopener noreferrer">Manual Integral de Ingeniería de Datos</a></li>
+      <li><a href="https://www.amazon.com/dp/B0HBRM2F39" target="_blank" rel="noopener noreferrer">Manual Integral de Marketing Digital Estratégico</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Andrés Felipe Osorio Quintero, Ingeniero de Software. Cofundador de Sodevweb.</p>
+  <p><a href="https://andresfelipeoq.github.io/sodevweb/" target="_blank" rel="noopener noreferrer">Sodevweb</a> / <a href="https://www.youtube.com/@TecnicosUdeCaldas" target="_blank" rel="noopener noreferrer">YouTube</a></p>
+</footer>
+
+<button id="toTop" class="top-btn" aria-label="Volver arriba"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script src="script.js"></script>
+</body>
+</html>
